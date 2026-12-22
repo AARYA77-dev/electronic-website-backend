@@ -14,13 +14,13 @@
     "@prisma/client": "^5.12.1",
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
-    "express": "^5.2.1",
+    "express": "^5.3.0",
     "express-fileupload": "^1.5.2",
     "mysql": "^2.18.1",
     "mysql2": "^3.16.3",
-    "nanoid": "^5.1.6",
+    "nanoid": "^6.0.2",
     "prisma": "^7.3.0",
-    "socket.io": "^4.8.4",
-    "socket.io-client": "^4.8.1"
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.8.4"
   }
 }
